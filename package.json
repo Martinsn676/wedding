@@ -1,0 +1,27 @@
+{
+  "name": "wedding",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Martinsn676/wedding.git"
+  },
+  "devDependencies": {
+    "sass": "^1.83.4"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Martinsn676/wedding/issues"
+  },
+  "homepage": "https://github.com/Martinsn676/wedding#readme",
+  "type": "module",
+  "dependencies": {
+    "resend": "^6.12.3"
+  }
+}
